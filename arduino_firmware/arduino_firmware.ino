@@ -5,8 +5,8 @@
 Adafruit_MPU6050 mpu;
 
 // Analog pins for the flex sensors
-// Note: Assuming an Arduino Nano/Uno compatible board.
-// Pinky is on A6 because A4 and A5 are used for I2C (SDA, SCL) by the MPU6050.
+// Pinky defaults to A6 because A4 and A5 are used for I2C (SDA, SCL).
+// If your board does not expose A6, move pinkyPin to another free analog pin.
 const int thumbPin = A0;
 const int indexPin = A1;
 const int middlePin = A2;

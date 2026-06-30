@@ -1,0 +1,6 @@
+numpy
+pandas
+pyserial
+pyttsx3
+scikit-learn
+tensorflow
